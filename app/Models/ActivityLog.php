@@ -28,6 +28,7 @@ class ActivityLog extends Model
         'reason',
         'details',
         'ip_address',
+        'created_at',
     ];
     // @enddbml-sync:fillable
 

@@ -25,6 +25,8 @@ class UserFactory extends Factory
             'password' => self::$password ??= Hash::make('password'),
 
             'remember_token' => Str::random(10),
+
+            'is_active' => true,
         ];
     }
 
