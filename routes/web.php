@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\EmployeeController;
+use App\Http\Controllers\EmployeeRequestController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 
@@ -15,6 +16,7 @@ Route::middleware(['auth', 'verified', 'role'])->group(function () {
 
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::resource('employees', EmployeeController::class);
+    Route::resource('employee_requests', EmployeeRequestController::class);
 });
 
 Route::middleware('auth')->group(function () {
